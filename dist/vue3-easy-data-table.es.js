@@ -1,156 +1,156 @@
-import { defineComponent as ne, useCssVars as ce, unref as t, computed as y, inject as ie, openBlock as f, createElementBlock as m, withModifiers as Te, createElementVNode as C, normalizeClass as F, ref as Q, watch as ae, onMounted as Re, onBeforeUnmount as _t, toDisplayString as J, Fragment as z, renderList as ve, useSlots as et, renderSlot as L, createCommentVNode as O, reactive as It, toRefs as Bt, provide as Xe, nextTick as At, normalizeStyle as Ne, createBlock as ke, mergeProps as te, normalizeProps as Ce, guardReactiveProps as Se, createTextVNode as Ye, createVNode as Ze, isRef as $t, createSlots as Rt, withCtx as Tt } from "vue";
-const Lt = ["checked"], Ft = /* @__PURE__ */ ne({
+import { defineComponent as ee, useCssVars as ie, unref as t, computed as y, inject as ue, openBlock as g, createElementBlock as b, withModifiers as Re, createElementVNode as C, normalizeClass as T, ref as Q, watch as Z, onMounted as $e, onBeforeUnmount as St, toDisplayString as J, Fragment as z, renderList as pe, useSlots as Ze, renderSlot as D, createCommentVNode as V, reactive as _t, toRefs as It, provide as Qe, nextTick as Bt, normalizeStyle as Ne, createBlock as ke, mergeProps as se, normalizeProps as Ce, guardReactiveProps as Se, createTextVNode as Xe, createVNode as Ye, isRef as At, createSlots as $t, withCtx as Rt } from "vue";
+const Tt = ["checked"], Lt = /* @__PURE__ */ ee({
   __name: "MultipleSelectCheckBox",
   props: {
     status: { type: String, required: !0 }
   },
   emits: ["change"],
-  setup(i, { emit: o }) {
-    ce((n) => ({
-      v6c4ddd9d: t(h)
+  setup(i, { emit: s }) {
+    ie((n) => ({
+      v6c4ddd9d: t(m)
     }));
-    const d = o, e = i, c = y(() => e.status === "allSelected"), r = () => {
+    const d = s, e = i, c = y(() => e.status === "allSelected"), r = () => {
       d("change", !c.value);
-    }, h = ie("themeColor");
-    return (n, a) => (f(), m("div", {
+    }, m = ue("themeColor");
+    return (n, a) => (g(), b("div", {
       class: "easy-checkbox",
-      onClick: Te(r, ["stop", "prevent"])
+      onClick: Re(r, ["stop", "prevent"])
     }, [
       C("input", {
         type: "checkbox",
         checked: c.value,
-        class: F(i.status)
-      }, null, 10, Lt),
+        class: T(i.status)
+      }, null, 10, Tt),
       a[0] || (a[0] = C("label", { for: "checbox" }, null, -1))
     ]));
   }
-}), re = (i, o) => {
+}), te = (i, s) => {
   const d = i.__vccOpts || i;
-  for (const [e, c] of o)
+  for (const [e, c] of s)
     d[e] = c;
   return d;
-}, Et = /* @__PURE__ */ re(Ft, [["__scopeId", "data-v-a4f7a9f7"]]), Mt = ["checked"], Dt = /* @__PURE__ */ ne({
+}, Ft = /* @__PURE__ */ te(Lt, [["__scopeId", "data-v-a4f7a9f7"]]), Et = ["checked"], Mt = /* @__PURE__ */ ee({
   __name: "SingleSelectCheckBox",
   props: {
     checked: { type: Boolean, required: !0 }
   },
   emits: ["change"],
-  setup(i, { emit: o }) {
-    ce((c) => ({
+  setup(i, { emit: s }) {
+    ie((c) => ({
       v40e7d8e4: t(e)
     }));
-    const d = o, e = ie("themeColor");
-    return (c, r) => (f(), m("div", {
+    const d = s, e = ue("themeColor");
+    return (c, r) => (g(), b("div", {
       class: "easy-checkbox",
-      onClick: r[0] || (r[0] = Te((h) => d("change"), ["stop", "prevent"]))
+      onClick: r[0] || (r[0] = Re((m) => d("change"), ["stop", "prevent"]))
     }, [
       C("input", {
         type: "checkbox",
         checked: i.checked
-      }, null, 8, Mt),
+      }, null, 8, Et),
       r[1] || (r[1] = C("label", { for: "checbox" }, null, -1))
     ]));
   }
-}), Ht = /* @__PURE__ */ re(Dt, [["__scopeId", "data-v-6888cda2"]]), Ot = { class: "easy-data-table__rows-selector" }, Wt = { class: "rows-input" }, Vt = ["onClick"], qt = /* @__PURE__ */ ne({
+}), Dt = /* @__PURE__ */ te(Mt, [["__scopeId", "data-v-6888cda2"]]), Ht = { class: "easy-data-table__rows-selector" }, Ot = { class: "rows-input" }, Wt = ["onClick"], Vt = /* @__PURE__ */ ee({
   __name: "RowsSelector",
   props: {
     modelValue: { type: Number, required: !0 },
     rowsItems: { type: Array, required: !0 }
   },
   emits: ["update:modelValue"],
-  setup(i, { emit: o }) {
-    ce((g) => ({
-      v0cb8ba64: t(E)
+  setup(i, { emit: s }) {
+    ie((f) => ({
+      v0cb8ba64: t(L)
     }));
-    const d = i, e = o, c = Q(!1), r = Q(!1), h = ie("dataTable");
-    ae(c, (g) => {
-      if (g && h) {
-        const I = window.innerHeight, w = h.value.getBoundingClientRect().height, k = h.value.getBoundingClientRect().top;
-        I - (w + k) <= 100 ? r.value = !0 : r.value = !1;
+    const d = i, e = s, c = Q(!1), r = Q(!1), m = ue("dataTable");
+    Z(c, (f) => {
+      if (f && m) {
+        const _ = window.innerHeight, w = m.value.getBoundingClientRect().height, k = m.value.getBoundingClientRect().top;
+        _ - (w + k) <= 100 ? r.value = !0 : r.value = !1;
       }
     });
     const n = y({
       get: () => d.modelValue,
-      set: (g) => {
-        e("update:modelValue", g);
+      set: (f) => {
+        e("update:modelValue", f);
       }
-    }), a = (g) => {
-      n.value = g, c.value = !1;
-    }, u = (g, I) => {
-      let w = g.parentNode;
+    }), a = (f) => {
+      n.value = f, c.value = !1;
+    }, u = (f, _) => {
+      let w = f.parentNode;
       for (; w != null; ) {
-        if (w.classList && w.classList.contains(I))
+        if (w.classList && w.classList.contains(_))
           return !0;
         w = w.parentNode;
       }
       return !1;
-    }, P = (g) => {
-      u(g.target, "easy-data-table__rows-selector") || (c.value = !1);
+    }, P = (f) => {
+      u(f.target, "easy-data-table__rows-selector") || (c.value = !1);
     };
-    Re(() => {
+    $e(() => {
       document.addEventListener("click", P);
-    }), _t(() => {
+    }), St(() => {
       document.removeEventListener("click", P);
     });
-    const E = ie("themeColor");
-    return (g, I) => (f(), m("div", Ot, [
+    const L = ue("themeColor");
+    return (f, _) => (g(), b("div", Ht, [
       C("div", {
         class: "rows-input__wrapper",
-        onClick: I[0] || (I[0] = (w) => c.value = !c.value)
+        onClick: _[0] || (_[0] = (w) => c.value = !c.value)
       }, [
-        C("div", Wt, J(n.value), 1),
-        I[1] || (I[1] = C("div", { class: "triangle" }, null, -1))
+        C("div", Ot, J(n.value), 1),
+        _[1] || (_[1] = C("div", { class: "triangle" }, null, -1))
       ]),
       C("ul", {
-        class: F(["select-items", { show: c.value, inside: r.value }])
+        class: T(["select-items", { show: c.value, inside: r.value }])
       }, [
-        (f(!0), m(z, null, ve(i.rowsItems, (w) => (f(), m("li", {
+        (g(!0), b(z, null, pe(i.rowsItems, (w) => (g(), b("li", {
           key: w,
-          class: F({ selected: w === n.value }),
+          class: T({ selected: w === n.value }),
           onClick: (k) => a(w)
-        }, J(w), 11, Vt))), 128))
+        }, J(w), 11, Wt))), 128))
       ], 2)
     ]));
   }
-}), Jt = /* @__PURE__ */ re(qt, [["__scopeId", "data-v-987edf5d"]]), jt = { class: "lds-ring" }, zt = /* @__PURE__ */ ne({
+}), qt = /* @__PURE__ */ te(Vt, [["__scopeId", "data-v-987edf5d"]]), Jt = { class: "lds-ring" }, jt = /* @__PURE__ */ ee({
   __name: "Loading",
   setup(i) {
-    ce((d) => ({
-      v644dfd8b: t(o)
+    ie((d) => ({
+      v644dfd8b: t(s)
     }));
-    const o = ie("themeColor");
-    return (d, e) => (f(), m("div", jt, [...e[0] || (e[0] = [
+    const s = ue("themeColor");
+    return (d, e) => (g(), b("div", Jt, [...e[0] || (e[0] = [
       C("div", null, null, -1),
       C("div", null, null, -1),
       C("div", null, null, -1),
       C("div", null, null, -1)
     ])]));
   }
-}), Ut = /* @__PURE__ */ re(zt, [["__scopeId", "data-v-5bb24651"]]), Gt = { class: "loader-line" }, Kt = /* @__PURE__ */ ne({
+}), zt = /* @__PURE__ */ te(jt, [["__scopeId", "data-v-5bb24651"]]), Ut = { class: "loader-line" }, Gt = /* @__PURE__ */ ee({
   __name: "LoadingLine",
   setup(i) {
-    ce((d) => ({
-      v2e803a57: t(o)
+    ie((d) => ({
+      v2e803a57: t(s)
     }));
-    const o = ie("themeColor");
-    return (d, e) => (f(), m("div", Gt));
+    const s = ue("themeColor");
+    return (d, e) => (g(), b("div", Ut));
   }
-}), Qt = /* @__PURE__ */ re(Kt, [["__scopeId", "data-v-f4b8ce45"]]), Xt = { class: "buttons-pagination" }, Yt = ["onClick"], ue = 7, Zt = /* @__PURE__ */ ne({
+}), Kt = /* @__PURE__ */ te(Gt, [["__scopeId", "data-v-f4b8ce45"]]), Qt = { class: "buttons-pagination" }, Xt = ["onClick"], oe = 7, Yt = /* @__PURE__ */ ee({
   __name: "ButtonsPagination",
   props: {
     maxPaginationNumber: { type: Number, required: !0 },
     currentPaginationNumber: { type: Number, required: !0 }
   },
   emits: ["updatePage"],
-  setup(i, { emit: o }) {
-    ce((n) => ({
-      v956548d4: t(h)
+  setup(i, { emit: s }) {
+    ie((n) => ({
+      v956548d4: t(m)
     }));
-    const d = o, e = i, c = (n) => {
+    const d = s, e = i, c = (n) => {
       n.type === "button" && !n.active && d("updatePage", n.page);
     }, r = y(() => {
       const n = [];
-      if (e.maxPaginationNumber <= ue)
+      if (e.maxPaginationNumber <= oe)
         for (let a = 1; a <= e.maxPaginationNumber; a += 1)
           n.push({
             type: "button",
@@ -159,7 +159,7 @@ const Lt = ["checked"], Ft = /* @__PURE__ */ ne({
             activePrev: a + 1 === e.currentPaginationNumber
           });
       else if ([1, 2, e.maxPaginationNumber, e.maxPaginationNumber - 1].includes(e.currentPaginationNumber))
-        for (let a = 1; a <= ue; a += 1)
+        for (let a = 1; a <= oe; a += 1)
           if (a <= 3)
             n.push({
               type: "button",
@@ -172,7 +172,7 @@ const Lt = ["checked"], Ft = /* @__PURE__ */ ne({
               type: "omission"
             });
           else {
-            const u = e.maxPaginationNumber - (ue - a);
+            const u = e.maxPaginationNumber - (oe - a);
             n.push({
               type: "button",
               page: u,
@@ -181,7 +181,7 @@ const Lt = ["checked"], Ft = /* @__PURE__ */ ne({
             });
           }
       else if ([3, 4].includes(e.currentPaginationNumber))
-        for (let a = 1; a <= ue; a += 1)
+        for (let a = 1; a <= oe; a += 1)
           a <= 5 ? n.push({
             type: "button",
             page: a,
@@ -196,7 +196,7 @@ const Lt = ["checked"], Ft = /* @__PURE__ */ ne({
             activePrev: a + 1 === e.currentPaginationNumber
           });
       else if ([e.maxPaginationNumber - 2, e.maxPaginationNumber - 3].includes(e.currentPaginationNumber))
-        for (let a = 1; a <= ue; a += 1)
+        for (let a = 1; a <= oe; a += 1)
           if (a === 1)
             n.push({
               type: "button",
@@ -209,7 +209,7 @@ const Lt = ["checked"], Ft = /* @__PURE__ */ ne({
               type: "omission"
             });
           else {
-            const u = e.maxPaginationNumber - (ue - a);
+            const u = e.maxPaginationNumber - (oe - a);
             n.push({
               type: "button",
               page: u,
@@ -218,7 +218,7 @@ const Lt = ["checked"], Ft = /* @__PURE__ */ ne({
             });
           }
       else
-        for (let a = 1; a <= ue; a += 1)
+        for (let a = 1; a <= oe; a += 1)
           if (a === 1)
             n.push({
               type: "button",
@@ -247,52 +247,52 @@ const Lt = ["checked"], Ft = /* @__PURE__ */ ne({
             });
           }
       return n;
-    }), h = ie("themeColor");
-    return (n, a) => (f(), m("div", Xt, [
-      (f(!0), m(z, null, ve(r.value, (u, P) => (f(), m("div", {
+    }), m = ue("themeColor");
+    return (n, a) => (g(), b("div", Qt, [
+      (g(!0), b(z, null, pe(r.value, (u, P) => (g(), b("div", {
         key: P,
-        class: F(["item", {
+        class: T(["item", {
           button: u.type === "button",
           active: u.type === "button" && u.active,
           "active-prev": u.type === "button" && u.activePrev,
           omission: u.type === "omission"
         }]),
-        onClick: (E) => c(u)
-      }, J(u.type === "button" ? u.page : "..."), 11, Yt))), 128))
+        onClick: (L) => c(u)
+      }, J(u.type === "button" ? u.page : "..."), 11, Xt))), 128))
     ]));
   }
-}), ea = /* @__PURE__ */ re(Zt, [["__scopeId", "data-v-a6c9fa11"]]), ta = /* @__PURE__ */ ne({
+}), Zt = /* @__PURE__ */ te(Yt, [["__scopeId", "data-v-a6c9fa11"]]), ea = /* @__PURE__ */ ee({
   __name: "PaginationArrows",
   props: {
     isFirstPage: { type: Boolean, required: !1 },
     isLastPage: { type: Boolean, required: !1 }
   },
   emits: ["clickPrevPage", "clickNextPage"],
-  setup(i, { emit: o }) {
-    const d = o, e = et();
-    return (c, r) => (f(), m(z, null, [
+  setup(i, { emit: s }) {
+    const d = s, e = Ze();
+    return (c, r) => (g(), b(z, null, [
       C("div", {
-        class: F(["previous-page__click-button", { "first-page": i.isFirstPage }]),
-        onClick: r[0] || (r[0] = (h) => d("clickPrevPage"))
+        class: T(["previous-page__click-button", { "first-page": i.isFirstPage }]),
+        onClick: r[0] || (r[0] = (m) => d("clickPrevPage"))
       }, [...r[2] || (r[2] = [
         C("span", { class: "arrow arrow-right" }, null, -1)
       ])], 2),
-      t(e).buttonsPagination ? L(c.$slots, "buttonsPagination", {}, void 0, !0, 0) : O("", !0),
+      t(e).buttonsPagination ? D(c.$slots, "buttonsPagination", {}, void 0, !0, 0) : V("", !0),
       C("div", {
-        class: F(["next-page__click-button", { "last-page": i.isLastPage }]),
-        onClick: r[1] || (r[1] = (h) => d("clickNextPage"))
+        class: T(["next-page__click-button", { "last-page": i.isLastPage }]),
+        onClick: r[1] || (r[1] = (m) => d("clickNextPage"))
       }, [...r[3] || (r[3] = [
         C("span", { class: "arrow arrow-left" }, null, -1)
       ])], 2)
     ], 64));
   }
-}), aa = /* @__PURE__ */ re(ta, [["__scopeId", "data-v-47c369b3"]]);
-function na(i, o, d, e) {
+}), ta = /* @__PURE__ */ te(ea, [["__scopeId", "data-v-47c369b3"]]);
+function aa(i, s, d, e) {
   return {
-    clickRow: (r, h, n) => {
-      if (i.value !== h) return;
+    clickRow: (r, m, n) => {
+      if (i.value !== m) return;
       const a = { ...r };
-      if (o.value) {
+      if (s.value) {
         const { checkbox: u } = r;
         delete a.checkbox, a.isSelected = u;
       }
@@ -304,18 +304,18 @@ function na(i, o, d, e) {
     }
   };
 }
-function ra(i, o, d) {
+function na(i, s, d) {
   const e = Q([]);
   return {
     expandingItemIndexList: e,
-    updateExpandingItemIndexList: (h, n, a) => {
+    updateExpandingItemIndexList: (m, n, a) => {
       a.stopPropagation();
-      const u = e.value.indexOf(h);
+      const u = e.value.indexOf(m);
       if (u !== -1)
         e.value.splice(u, 1);
       else {
-        const P = i.value.findIndex((E) => JSON.stringify(E) === JSON.stringify(n));
-        d("expandRow", o.value + P, n), e.value.push(o.value + P);
+        const P = i.value.findIndex((L) => JSON.stringify(L) === JSON.stringify(n));
+        d("expandRow", s.value + P, n), e.value.push(s.value + P);
       }
     },
     clearExpandingItemIndexList: () => {
@@ -323,110 +323,110 @@ function ra(i, o, d) {
     }
   };
 }
-function la(i) {
-  const o = y(() => i.value.filter((c) => c.fixed)), d = y(() => o.value.length ? o.value[o.value.length - 1].value : ""), e = y(() => {
-    if (!o.value.length) return [];
-    const c = o.value.map((r) => r.width ?? 100);
-    return o.value.map((r, h) => ({
+function ra(i) {
+  const s = y(() => i.value.filter((c) => c.fixed)), d = y(() => s.value.length ? s.value[s.value.length - 1].value : ""), e = y(() => {
+    if (!s.value.length) return [];
+    const c = s.value.map((r) => r.width ?? 100);
+    return s.value.map((r, m) => ({
       value: r.value,
       fixed: r.fixed ?? !0,
       width: r.width ?? 100,
-      distance: h === 0 ? 0 : c.reduce((n, a, u) => {
+      distance: m === 0 ? 0 : c.reduce((n, a, u) => {
         let P = n;
-        return u < h && (P += a), P;
+        return u < m && (P += a), P;
       })
     }));
   });
   return {
-    fixedHeaders: o,
+    fixedHeaders: s,
     lastFixedColumn: d,
     fixedColumnsInfos: e
   };
 }
-function sa(i, o, d, e, c, r, h, n, a, u, P, E, g, I, w, k, $, j, U) {
-  const v = y(() => h.value.findIndex((b) => b.fixed) !== -1), _ = y(() => v.value ? h.value.filter((b) => b.fixed) : []), B = y(() => h.value.filter((b) => !b.fixed)), p = Q(((b, W) => Array.isArray(b) && Array.isArray(W) ? {
-    sortBy: b,
-    sortDesc: W.map((S) => S === "desc")
-  } : b !== "" ? {
+function la(i, s, d, e, c, r, m, n, a, u, P, L, f, _, w, k, $, j, U) {
+  const v = y(() => m.value.findIndex((h) => h.fixed) !== -1), I = y(() => v.value ? m.value.filter((h) => h.fixed) : []), B = y(() => m.value.filter((h) => !h.fixed)), p = Q(((h, W) => Array.isArray(h) && Array.isArray(W) ? {
+    sortBy: h,
+    sortDesc: W.map((A) => A === "desc")
+  } : h !== "" ? {
     sortBy: w.value,
     sortDesc: k.value === "desc"
-  } : null)(w.value, k.value)), A = y(() => {
+  } : null)(w.value, k.value)), S = y(() => {
     const W = [
-      ..._.value,
+      ...I.value,
       ...B.value
-    ].map((Y) => {
-      const M = Object.assign(Y);
-      if (M.sortable && (M.sortType = "none"), g.value)
-        if (Array.isArray(g.value.sortBy) && Array.isArray(g.value.sortType) && g.value.sortBy.includes(M.value)) {
-          const fe = g.value.sortBy.indexOf(M.value);
-          M.sortType = g.value.sortType[fe];
-        } else M.value === g.value.sortBy && g.value.sortType && (M.sortType = g.value.sortType);
+    ].map((de) => {
+      const M = Object.assign(de);
+      if (M.sortable && (M.sortType = "none"), f.value)
+        if (Array.isArray(f.value.sortBy) && Array.isArray(f.value.sortType) && f.value.sortBy.includes(M.value)) {
+          const ne = f.value.sortBy.indexOf(M.value);
+          M.sortType = f.value.sortType[ne];
+        } else M.value === f.value.sortBy && f.value.sortType && (M.sortType = f.value.sortType);
       if (p.value && Array.isArray(p.value.sortBy) && Array.isArray(p.value.sortDesc) && p.value.sortBy.includes(M.value)) {
-        const fe = p.value.sortBy.indexOf(M.value);
-        M.sortType = p.value.sortDesc[fe] ? "desc" : "asc";
+        const ne = p.value.sortBy.indexOf(M.value);
+        M.sortType = p.value.sortDesc[ne] ? "desc" : "asc";
       } else p.value && M.value === p.value.sortBy && (M.sortType = p.value.sortDesc ? "desc" : "asc");
       return M;
     });
-    let S = [];
-    n.value ? S = [c.value || v.value ? {
+    let A = [];
+    n.value ? A = [c.value || v.value ? {
       text: "",
       value: "expand",
       fixed: !0,
       width: d.value
-    } : { text: "", value: "expand" }, ...W] : S = W;
-    let V = [];
-    I.value ? V = [r.value || v.value ? {
+    } : { text: "", value: "expand" }, ...W] : A = W;
+    let O = [];
+    _.value ? O = [r.value || v.value ? {
       text: i.value,
       value: "index",
       fixed: !0,
       width: a.value
-    } : { text: i.value, value: "index" }, ...S] : V = S;
-    let X = [];
-    return u.value ? X = [e.value || v.value ? {
+    } : { text: i.value, value: "index" }, ...A] : O = A;
+    let ae = [];
+    return u.value ? ae = [e.value || v.value ? {
       text: "checkbox",
       value: "checkbox",
       fixed: !0,
-      width: o.value ?? 36
-    } : { text: "checkbox", value: "checkbox" }, ...V] : X = V, X;
-  }), R = y(() => A.value.map((b) => b.value));
+      width: s.value ?? 36
+    } : { text: "checkbox", value: "checkbox" }, ...O] : ae = O, ae;
+  }), E = y(() => S.value.map((h) => h.value));
   return {
     clientSortOptions: p,
-    headerColumns: R,
-    headersForRender: A,
-    updateSortField: (b, W) => {
-      let S = null;
-      if (W === "none" ? S = "asc" : W === "asc" ? S = "desc" : S = E.value ? "asc" : null, P.value && j(b, S), p.value && Array.isArray(p.value.sortBy) && Array.isArray(p.value.sortDesc)) {
-        const V = p.value.sortBy.indexOf(b);
-        V === -1 ? S !== null && (p.value.sortBy.push(b), p.value.sortDesc.push(S === "desc")) : S === null ? (p.value.sortDesc.splice(V, 1), p.value.sortBy.splice(V, 1)) : p.value.sortDesc[V] = S === "desc";
-      } else S === null ? p.value = null : p.value = {
-        sortBy: b,
-        sortDesc: S === "desc"
+    headerColumns: E,
+    headersForRender: S,
+    updateSortField: (h, W) => {
+      let A = null;
+      if (W === "none" ? A = "asc" : W === "asc" ? A = "desc" : A = L.value ? "asc" : null, P.value && j(h, A), p.value && Array.isArray(p.value.sortBy) && Array.isArray(p.value.sortDesc)) {
+        const O = p.value.sortBy.indexOf(h);
+        O === -1 ? A !== null && (p.value.sortBy.push(h), p.value.sortDesc.push(A === "desc")) : A === null ? (p.value.sortDesc.splice(O, 1), p.value.sortBy.splice(O, 1)) : p.value.sortDesc[O] = A === "desc";
+      } else A === null ? p.value = null : p.value = {
+        sortBy: h,
+        sortDesc: A === "desc"
       };
       U("updateSort", {
-        sortType: S,
-        sortBy: b
+        sortType: A,
+        sortBy: h
       });
     },
-    isMultiSorting: (b) => g.value && Array.isArray(g.value.sortBy) ? g.value.sortBy.includes(b) : p.value && Array.isArray(p.value.sortBy) ? p.value.sortBy.includes(b) : !1,
-    getMultiSortNumber: (b) => g.value && Array.isArray(g.value.sortBy) ? g.value.sortBy.indexOf(b) + 1 : p.value && Array.isArray(p.value.sortBy) ? p.value.sortBy.indexOf(b) + 1 : !1
+    isMultiSorting: (h) => f.value && Array.isArray(f.value.sortBy) ? f.value.sortBy.includes(h) : p.value && Array.isArray(p.value.sortBy) ? p.value.sortBy.includes(h) : !1,
+    getMultiSortNumber: (h) => f.value && Array.isArray(f.value.sortBy) ? f.value.sortBy.indexOf(h) + 1 : p.value && Array.isArray(p.value.sortBy) ? p.value.sortBy.indexOf(h) + 1 : !1
   };
 }
-function oa(i, o, d, e, c, r, h, n, a) {
+function sa(i, s, d, e, c, r, m, n, a) {
   const u = y(() => (i.value - 1) * c.value + 1), P = y(() => d.value ? Math.min(a.value, i.value * c.value) : Math.min(
     n.value.length,
     i.value * c.value
-  )), E = y(() => d.value ? e.value : n.value.slice(u.value - 1, P.value)), g = y(() => h.value ? E.value.map((k, $) => ({ index: u.value + $, ...k })) : E.value), I = y(() => r.value.length === 0 || r.value.every(($) => n.value.findIndex((j) => JSON.stringify($) === JSON.stringify(j)) === -1) ? "noneSelected" : r.value.length === n.value.length && r.value.every((j) => n.value.findIndex((U) => JSON.stringify(j) === JSON.stringify(U)) !== -1) ? "allSelected" : "partSelected"), w = y(() => o.value ? I.value === "allSelected" ? g.value.map((k) => ({ checkbox: !0, ...k })) : I.value === "noneSelected" ? g.value.map((k) => ({ checkbox: !1, ...k })) : g.value.map((k) => ({ checkbox: r.value.findIndex((j) => {
+  )), L = y(() => d.value ? e.value : n.value.slice(u.value - 1, P.value)), f = y(() => m.value ? L.value.map((k, $) => ({ index: u.value + $, ...k })) : L.value), _ = y(() => r.value.length === 0 || r.value.every(($) => n.value.findIndex((j) => JSON.stringify($) === JSON.stringify(j)) === -1) ? "noneSelected" : r.value.length === n.value.length && r.value.every((j) => n.value.findIndex((U) => JSON.stringify(j) === JSON.stringify(U)) !== -1) ? "allSelected" : "partSelected"), w = y(() => s.value ? _.value === "allSelected" ? f.value.map((k) => ({ checkbox: !0, ...k })) : _.value === "noneSelected" ? f.value.map((k) => ({ checkbox: !1, ...k })) : f.value.map((k) => ({ checkbox: r.value.findIndex((j) => {
     const U = { ...k };
     return delete U.index, JSON.stringify(j) === JSON.stringify(U);
-  }) !== -1, ...k })) : g.value);
+  }) !== -1, ...k })) : f.value);
   return {
     currentPageFirstIndex: u,
     currentPageLastIndex: P,
-    multipleSelectStatus: I,
+    multipleSelectStatus: _,
     pageItems: w
   };
 }
-function ua(i, o, d, e, c, r, h) {
+function oa(i, s, d, e, c, r, m) {
   const n = Q(r.value ? r.value.page : i.value), a = y(() => Math.ceil(e.value / c.value)), u = y(() => a.value === 0 || n.value === a.value), P = y(() => n.value === 1);
   return {
     currentPaginationNumber: n,
@@ -435,32 +435,32 @@ function ua(i, o, d, e, c, r, h) {
     isFirstPage: P,
     nextPage: () => {
       if (e.value !== 0 && !u.value && !d.value)
-        if (o.value) {
+        if (s.value) {
           const k = n.value + 1;
-          h(k);
+          m(k);
         } else
           n.value += 1;
     },
     prevPage: () => {
       if (e.value !== 0 && !P.value && !d.value)
-        if (o.value) {
+        if (s.value) {
           const k = n.value - 1;
-          h(k);
+          m(k);
         } else
           n.value -= 1;
     },
     updatePage: (k) => {
       if (d.value || !Number.isFinite(k)) return;
       const $ = Math.min(Math.max(1, Math.trunc(k)), Math.max(1, a.value));
-      o.value ? h($) : n.value = $;
+      s.value ? m($) : n.value = $;
     },
     updateCurrentPaginationNumber: (k) => {
       n.value = k;
     }
   };
 }
-function ia(i, o, d, e) {
-  const c = y(() => !i.value && o.value.findIndex((n) => n === e.value) === -1 ? [e.value, ...o.value] : o.value), r = Q(d.value ? d.value.rowsPerPage : e.value);
+function ua(i, s, d, e) {
+  const c = y(() => !i.value && s.value.findIndex((n) => n === e.value) === -1 ? [e.value, ...s.value] : s.value), r = Q(d.value ? d.value.rowsPerPage : e.value);
   return {
     rowsItemsComputed: c,
     rowsPerPageRef: r,
@@ -469,7 +469,7 @@ function ia(i, o, d, e) {
     }
   };
 }
-function ca(i, o, d) {
+function ia(i, s, d) {
   const e = y({
     get: () => {
       if (i.value) {
@@ -502,7 +502,7 @@ function ca(i, o, d) {
     },
     updateServerOptionsSort: (n, a) => {
       if (e.value)
-        if (o.value && Array.isArray(e.value.sortBy) && Array.isArray(e.value.sortType)) {
+        if (s.value && Array.isArray(e.value.sortBy) && Array.isArray(e.value.sortType)) {
           const u = e.value.sortBy.findIndex((P) => P === n);
           u === -1 && a !== null && (e.value.sortBy.push(n), e.value.sortType.push(a)), a === null ? (e.value.sortBy.splice(u, 1), e.value.sortType.splice(u, 1)) : e.value.sortType[u] = a;
         } else
@@ -521,13 +521,13 @@ function ca(i, o, d) {
     }
   };
 }
-function D(i, o) {
+function H(i, s) {
   if (i.includes(".")) {
     const d = i.split("."), { length: e } = d;
     let c, r = 0;
     for (; r < e; ) {
       if (r === 0)
-        c = o[d[0]];
+        c = s[d[0]];
       else if (c && typeof c == "object")
         c = c[d[r]];
       else {
@@ -538,83 +538,83 @@ function D(i, o) {
     }
     return c ?? "";
   }
-  return o[i] ?? "";
+  return s[i] ?? "";
 }
-function da(i, o, d) {
+function ca(i, s, d) {
   const e = d.find((c) => c.value === i);
-  return e && e.formatFn ? e.formatFn(o) : o;
+  return e && e.formatFn ? e.formatFn(s) : s;
 }
-function va(i, o, d) {
-  const e = D(i, o), c = Array.isArray(e) ? e.join(",") : e;
-  return da(i, c, d);
+function da(i, s, d) {
+  const e = H(i, s), c = Array.isArray(e) ? e.join(",") : e;
+  return ca(i, c, d);
 }
-function pa(i, o, d, e, c, r, h, n, a, u) {
+function va(i, s, d, e, c, r, m, n, a, u) {
   const P = (v) => {
-    if (typeof r.value == "string" && r.value !== "") return D(r.value, v);
+    if (typeof r.value == "string" && r.value !== "") return H(r.value, v);
     if (Array.isArray(r.value)) {
-      let _ = "";
+      let I = "";
       return r.value.forEach((B) => {
-        _ += D(B, v);
-      }), _;
+        I += H(B, v);
+      }), I;
     }
     return Object.values(v).join(" ");
-  }, E = y(() => {
-    if (!d.value && h.value !== "") {
-      const v = new RegExp(h.value, "i");
-      return e.value.filter((_) => v.test(P(_)));
+  }, L = y(() => {
+    if (!d.value && m.value !== "") {
+      const v = new RegExp(m.value, "i");
+      return e.value.filter((I) => v.test(P(I)));
     }
     return e.value;
-  }), g = y(() => {
-    let v = [...E.value];
-    return o.value ? (o.value.forEach((_) => {
+  }), f = y(() => {
+    let v = [...L.value];
+    return s.value ? (s.value.forEach((I) => {
       v = v.filter((B) => {
-        const { field: H, comparison: p, criteria: A } = _;
+        const { field: F, comparison: p, criteria: S } = I;
         if (typeof p == "function")
-          return p(D(H, B), A);
-        const R = D(H, B);
+          return p(H(F, B), S);
+        const E = H(F, B);
         switch (p) {
           case "=":
-            return R === A;
+            return E === S;
           case "!=":
-            return R !== A;
+            return E !== S;
           case ">":
-            return R > A;
+            return E > S;
           case "<":
-            return R < A;
+            return E < S;
           case "<=":
-            return R <= A;
+            return E <= S;
           case ">=":
-            return R >= A;
+            return E >= S;
           case "between":
-            return R >= Math.min(...A) && R <= Math.max(...A);
+            return E >= Math.min(...S) && E <= Math.max(...S);
           case "in":
-            return A.includes(R);
+            return S.includes(E);
           default:
-            return R === A;
+            return E === S;
         }
       });
-    }), v) : E.value;
+    }), v) : L.value;
   });
-  ae(g, (v) => {
-    o.value && u("updateFilter", v);
+  Z(f, (v) => {
+    s.value && u("updateFilter", v);
   }, { immediate: !0, deep: !0 });
-  function I(v, _, B, H) {
-    const p = v[H], A = _[H];
-    return (H === 0 ? B : I(v, _, B, H - 1)).sort((de, G) => {
-      let pe = !0;
-      for (let b = 0; b < H; b += 1)
-        if (D(v[b], de) !== D(v[b], G)) {
-          pe = !1;
+  function _(v, I, B, F) {
+    const p = v[F], S = I[F];
+    return (F === 0 ? B : _(v, I, B, F - 1)).sort((G, ce) => {
+      let fe = !0;
+      for (let h = 0; h < F; h += 1)
+        if (H(v[h], G) !== H(v[h], ce)) {
+          fe = !1;
           break;
         }
-      return pe ? D(p, de) < D(p, G) ? A ? 1 : -1 : D(p, de) > D(p, G) ? A ? -1 : 1 : 0 : 0;
+      return fe ? H(p, G) < H(p, ce) ? S ? 1 : -1 : H(p, G) > H(p, ce) ? S ? -1 : 1 : 0 : 0;
     });
   }
   const w = y(() => {
     if (d.value) return e.value;
-    if (i.value === null) return g.value;
-    const { sortBy: v, sortDesc: _ } = i.value, B = [...g.value];
-    return a && Array.isArray(v) && Array.isArray(_) ? v.length === 0 ? B : I(v, _, B, v.length - 1) : B.sort((H, p) => D(v, H) < D(v, p) ? _ ? 1 : -1 : D(v, H) > D(v, p) ? _ ? -1 : 1 : 0);
+    if (i.value === null) return f.value;
+    const { sortBy: v, sortDesc: I } = i.value, B = [...f.value];
+    return a && Array.isArray(v) && Array.isArray(I) ? v.length === 0 ? B : _(v, I, B, v.length - 1) : B.sort((F, p) => H(v, F) < H(v, p) ? I ? 1 : -1 : H(v, F) > H(v, p) ? I ? -1 : 1 : 0);
   }), k = y(() => d.value ? n.value : w.value.length), $ = y({
     get: () => c.value ?? [],
     set: (v) => {
@@ -629,8 +629,8 @@ function pa(i, o, d, e, c, r, h, n, a, u) {
       $.value = v ? w.value : [], v && u("selectAll");
     },
     toggleSelectItem: (v) => {
-      const _ = v.checkbox;
-      if (delete v.checkbox, delete v.index, _)
+      const I = v.checkbox;
+      if (delete v.checkbox, delete v.index, I)
         $.value = $.value.filter((B) => JSON.stringify(B) !== JSON.stringify(v)), u("deselectRow", v);
       else {
         const B = $.value;
@@ -639,7 +639,7 @@ function pa(i, o, d, e, c, r, h, n, a, u) {
     }
   };
 }
-const fa = {
+const pa = {
   alternating: {
     type: Boolean,
     default: !1
@@ -663,10 +663,6 @@ const fa = {
   expandColumnWidth: {
     type: Number,
     default: 36
-  },
-  expandFullWidth: {
-    type: Boolean,
-    default: !1
   },
   filterOptions: {
     type: Array,
@@ -826,7 +822,7 @@ const fa = {
   },
   showExpandIcon: {
     type: Function,
-    default: (i, o) => !0
+    default: (i, s) => !0
   },
   useColumnMaxWidth: {
     type: [Boolean, Number],
@@ -844,28 +840,28 @@ const fa = {
     type: Boolean,
     default: !0
   }
-}, ga = ["id"], ya = ["onClick"], ma = {
+}, fa = ["id"], ga = ["onClick"], ya = {
   key: 3,
   class: "header-text"
-}, ha = {
+}, ma = {
   key: 5,
   class: "multi-sort__number"
-}, ba = ["onClick", "onDblclick", "onContextmenu"], xa = ["onClick"], Pa = { key: 1 }, ka = ["colspan"], wa = {
+}, ba = ["onClick", "onDblclick", "onContextmenu"], ha = ["onClick"], xa = {
   key: 0,
   class: "vue3-easy-data-table__loading"
-}, Na = { class: "loading-entity" }, Ca = {
+}, Pa = { class: "loading-entity" }, ka = {
   key: 1,
   class: "vue3-easy-data-table__message"
-}, Sa = {
+}, wa = {
   key: 0,
   class: "vue3-easy-data-table__footer"
-}, _a = {
+}, Na = {
   key: 0,
   class: "pagination__rows-per-page"
-}, Ia = { class: "pagination__items-index" }, Ba = /* @__PURE__ */ ne({
+}, Ca = { class: "pagination__items-index" }, Sa = /* @__PURE__ */ ee({
   __name: "DataTable",
   props: {
-    ...fa,
+    ...pa,
     items: {
       type: Array,
       required: !0
@@ -889,409 +885,402 @@ const fa = {
     "updateTotalItems",
     "selectAll"
   ],
-  setup(i, { expose: o, emit: d }) {
-    ce((l) => ({
-      v6b1128eb: ot.value,
-      v72ad42e5: st.value
+  setup(i, { expose: s, emit: d }) {
+    ie((l) => ({
+      v3b5b3229: st.value,
+      dd281b32: lt.value
     }));
-    const e = i, c = {}, r = It({}), h = y(() => e.useColumnMaxWidth ? `max-width: ${e.useColumnMaxWidth}px; word-break: break-word; overflow-wrap: break-word` : ""), n = (l, T) => {
-      l && (c[T] = l);
+    const e = i, c = {}, r = _t({}), m = y(() => e.useColumnMaxWidth ? `max-width: ${e.useColumnMaxWidth}px; word-break: break-word; overflow-wrap: break-word` : ""), n = (l, R) => {
+      l && (c[R] = l);
     }, {
       tableNodeId: a,
       clickEventType: u,
       bodyTextDirection: P,
-      checkboxColumnWidth: E,
-      currentPage: g,
-      expandColumnWidth: I,
-      expandFullWidth: w,
-      filterOptions: k,
-      fixedCheckbox: $,
-      fixedExpand: j,
-      fixedHeader: U,
-      fixedIndex: v,
-      headers: _,
-      headerTextDirection: B,
-      indexColumnWidth: H,
-      items: p,
-      itemsSelected: A,
-      loading: R,
-      mustSort: de,
+      checkboxColumnWidth: L,
+      currentPage: f,
+      expandColumnWidth: _,
+      filterOptions: w,
+      fixedCheckbox: k,
+      fixedExpand: $,
+      fixedHeader: j,
+      fixedIndex: U,
+      headers: v,
+      headerTextDirection: I,
+      indexColumnWidth: B,
+      items: F,
+      itemsSelected: p,
+      loading: S,
+      mustSort: E,
       multiSort: G,
-      rowsItems: pe,
-      rowsPerPage: b,
-      searchField: W,
-      searchValue: S,
-      serverItemsLength: V,
-      serverOptions: X,
-      showIndex: Y,
-      sortBy: M,
-      sortType: fe,
-      tableHeight: _e,
-      tableMinHeight: tt,
-      themeColor: at,
-      rowsOfPageSeparatorMessage: nt,
-      showIndexSymbol: rt,
-      preventContextMenuRow: lt
-    } = Bt(e), st = y(() => _e.value ? `${_e.value}px` : null), ot = y(() => `${tt.value}px`);
-    Xe("themeColor", at.value);
-    const q = et(), ut = y(() => !!q.pagination), it = y(() => !!q.loading), Le = y(() => !!q.expand), ct = y(() => !!q.body), Fe = Q(), Ie = Q();
-    Xe("dataTable", Fe);
-    const Ee = Q(!1);
-    Re(() => {
-      Ie.value.addEventListener("scroll", () => {
-        Ee.value = Ie.value.scrollLeft > 0;
+      rowsItems: ce,
+      rowsPerPage: fe,
+      searchField: h,
+      searchValue: W,
+      serverItemsLength: A,
+      serverOptions: O,
+      showIndex: ae,
+      sortBy: de,
+      sortType: M,
+      tableHeight: ne,
+      tableMinHeight: et,
+      themeColor: tt,
+      rowsOfPageSeparatorMessage: at,
+      showIndexSymbol: nt,
+      preventContextMenuRow: rt
+    } = It(e), lt = y(() => ne.value ? `${ne.value}px` : null), st = y(() => `${et.value}px`);
+    Qe("themeColor", tt.value);
+    const q = Ze(), ot = y(() => !!q.pagination), ut = y(() => !!q.loading), Te = y(() => !!q.expand), it = y(() => !!q.body), Le = Q(), _e = Q();
+    Qe("dataTable", Le);
+    const Fe = Q(!1);
+    $e(() => {
+      _e.value.addEventListener("scroll", () => {
+        Fe.value = _e.value.scrollLeft > 0;
       });
     });
-    const Z = d, Be = y(() => A.value !== null), le = y(() => X.value !== null), {
-      serverOptionsComputed: Ae,
-      updateServerOptionsPage: dt,
-      updateServerOptionsSort: vt,
-      updateServerOptionsRowsPerPage: pt
-    } = ca(
-      X,
-      G,
-      Z
-    ), {
-      clientSortOptions: Me,
-      headerColumns: De,
-      headersForRender: se,
-      updateSortField: ft,
-      isMultiSorting: gt,
-      getMultiSortNumber: yt
-    } = sa(
-      rt,
-      E,
-      I,
-      $,
-      j,
-      v,
-      _,
-      Le,
-      H,
-      Be,
-      le,
-      de,
-      Ae,
-      Y,
-      M,
-      fe,
-      G,
-      vt,
-      Z
-    ), {
-      rowsItemsComputed: He,
-      rowsPerPageRef: ee,
-      updateRowsPerPage: mt
+    const X = d, Ie = y(() => p.value !== null), re = y(() => O.value !== null), {
+      serverOptionsComputed: Be,
+      updateServerOptionsPage: ct,
+      updateServerOptionsSort: dt,
+      updateServerOptionsRowsPerPage: vt
     } = ia(
-      le,
-      pe,
-      X,
-      b
+      O,
+      G,
+      X
     ), {
-      totalItems: Oe,
-      selectItemsComputed: ht,
+      clientSortOptions: Ee,
+      headerColumns: Me,
+      headersForRender: ve,
+      updateSortField: pt,
+      isMultiSorting: ft,
+      getMultiSortNumber: gt
+    } = la(
+      nt,
+      L,
+      _,
+      k,
+      $,
+      U,
+      v,
+      Te,
+      B,
+      Ie,
+      re,
+      E,
+      Be,
+      ae,
+      de,
+      M,
+      G,
+      dt,
+      X
+    ), {
+      rowsItemsComputed: De,
+      rowsPerPageRef: Y,
+      updateRowsPerPage: yt
+    } = ua(
+      re,
+      ce,
+      O,
+      fe
+    ), {
+      totalItems: He,
+      selectItemsComputed: mt,
       totalItemsLength: we,
       toggleSelectAll: bt,
-      toggleSelectItem: xt
-    } = pa(
-      Me,
-      k,
-      le,
+      toggleSelectItem: ht
+    } = va(
+      Ee,
+      w,
+      re,
+      F,
       p,
-      A,
+      h,
       W,
-      S,
-      V,
+      A,
       G,
-      Z
+      X
     ), {
       currentPaginationNumber: K,
       maxPaginationNumber: ge,
       isLastPage: ye,
       isFirstPage: me,
-      nextPage: he,
-      prevPage: be,
+      nextPage: be,
+      prevPage: he,
       updatePage: xe,
-      updateCurrentPaginationNumber: Pt
-    } = ua(
-      g,
-      le,
-      R,
-      we,
-      ee,
-      X,
-      dt
-    ), {
-      currentPageFirstIndex: We,
-      currentPageLastIndex: Ve,
-      multipleSelectStatus: qe,
-      pageItems: oe
+      updateCurrentPaginationNumber: xt
     } = oa(
+      f,
+      re,
+      S,
+      we,
+      Y,
+      O,
+      ct
+    ), {
+      currentPageFirstIndex: Oe,
+      currentPageLastIndex: We,
+      multipleSelectStatus: Ve,
+      pageItems: le
+    } = sa(
       K,
-      Be,
-      le,
-      p,
-      ee,
-      ht,
+      Ie,
+      re,
+      F,
       Y,
-      Oe,
+      mt,
+      ae,
+      He,
       we
-    ), Pe = y(() => K.value === 0 ? 0 : (K.value - 1) * ee.value), {
-      expandingItemIndexList: Je,
-      updateExpandingItemIndexList: je,
-      clearExpandingItemIndexList: ze
-    } = ra(
-      oe,
-      Pe,
-      Z
-    ), {
-      fixedHeaders: $e,
-      lastFixedColumn: Ue,
-      fixedColumnsInfos: kt
-    } = la(
-      se
-    ), {
-      clickRow: Ge
+    ), Pe = y(() => K.value === 0 ? 0 : (K.value - 1) * Y.value), {
+      expandingItemIndexList: qe,
+      updateExpandingItemIndexList: Je,
+      clearExpandingItemIndexList: je
     } = na(
+      le,
+      Pe,
+      X
+    ), {
+      fixedHeaders: Ae,
+      lastFixedColumn: ze,
+      fixedColumnsInfos: Pt
+    } = ra(
+      ve
+    ), {
+      clickRow: Ue
+    } = aa(
       u,
-      Be,
-      Y,
-      Z
-    ), wt = (l, T) => {
-      lt.value && T.preventDefault(), Z("contextmenuRow", l, T);
-    }, Nt = (l, T) => {
-      const s = r[T], N = e.useColumnMaxWidth;
-      let x = l.width ?? ($e.value.length ? 100 : s);
+      Ie,
+      ae,
+      X
+    ), kt = (l, R) => {
+      rt.value && R.preventDefault(), X("contextmenuRow", l, R);
+    }, wt = (l, R) => {
+      const o = r[R], N = e.useColumnMaxWidth;
+      let x = l.width ?? (Ae.value.length ? 100 : o);
       return (!x || N && x > N) && (x = N), x ? `width: ${x}px; min-width: ${x}px;` : "";
-    }, Ct = () => {
+    }, Nt = () => {
       for (const l in c) {
-        const T = c[l];
-        r[l] = T.getBoundingClientRect().width;
+        const R = c[l];
+        r[l] = R.getBoundingClientRect().width;
       }
     };
-    Re(() => {
-      At(Ct);
+    $e(() => {
+      Bt(Nt);
     });
-    const Ke = (l, T = "th") => {
-      if (!$e.value.length) return;
-      const s = kt.value.find((N) => N.value === l);
-      if (s)
-        return `left: ${s.distance}px;z-index: ${T === "th" ? 3 : 1};position: sticky;`;
+    const Ge = (l, R = "th") => {
+      if (!Ae.value.length) return;
+      const o = Pt.value.find((N) => N.value === l);
+      if (o)
+        return `left: ${o.distance}px;z-index: ${R === "th" ? 3 : 1};position: sticky;`;
     };
-    return ae(R, (l, T) => {
-      Ae.value && l === !1 && T === !0 && (Pt(Ae.value.page), ze());
-    }), ae(ee, (l) => {
-      le.value ? pt(l) : xe(1);
-    }), ae([S, k], () => {
-      le.value || xe(1);
-    }), ae([K, Me, W, S, k], () => {
-      ze();
-    }, { deep: !0 }), ae(oe, (l) => {
-      Z("updatePageItems", l);
-    }, { deep: !0 }), ae(Oe, (l) => {
-      Z("updateTotalItems", l);
-    }, { deep: !0 }), o({
-      currentPageFirstIndex: We,
-      currentPageLastIndex: Ve,
+    return Z(S, (l, R) => {
+      Be.value && l === !1 && R === !0 && (xt(Be.value.page), je());
+    }), Z(Y, (l) => {
+      re.value ? vt(l) : xe(1);
+    }), Z([W, w], () => {
+      re.value || xe(1);
+    }), Z([K, Ee, h, W, w], () => {
+      je();
+    }, { deep: !0 }), Z(le, (l) => {
+      X("updatePageItems", l);
+    }, { deep: !0 }), Z(He, (l) => {
+      X("updateTotalItems", l);
+    }, { deep: !0 }), s({
+      currentPageFirstIndex: Oe,
+      currentPageLastIndex: We,
       clientItemsLength: we,
       maxPaginationNumber: ge,
       currentPaginationNumber: K,
       isLastPage: ye,
       isFirstPage: me,
-      nextPage: he,
-      prevPage: be,
+      nextPage: be,
+      prevPage: he,
       updatePage: xe,
-      rowsPerPageOptions: He,
-      rowsPerPageActiveOption: ee,
-      updateRowsPerPageActiveOption: mt
-    }), (l, T) => (f(), m("div", {
+      rowsPerPageOptions: De,
+      rowsPerPageActiveOption: Y,
+      updateRowsPerPageActiveOption: yt
+    }), (l, R) => (g(), b("div", {
       ref_key: "dataTable",
-      ref: Fe,
-      class: F(["vue3-easy-data-table", [l.tableClassName]])
+      ref: Le,
+      class: T(["vue3-easy-data-table", [l.tableClassName]])
     }, [
       C("div", {
         ref_key: "tableBody",
-        ref: Ie,
-        class: F(["vue3-easy-data-table__main", {
-          "fixed-header": t(U),
-          "fixed-height": t(_e),
-          "show-shadow": Ee.value,
-          "table-fixed": t($e).length,
+        ref: _e,
+        class: T(["vue3-easy-data-table__main", {
+          "fixed-header": t(j),
+          "fixed-height": t(ne),
+          "show-shadow": Fe.value,
+          "table-fixed": t(Ae).length,
           hoverable: !l.noHover,
           "border-cell": l.borderCell
         }])
       }, [
         C("table", { id: t(a) }, [
           C("colgroup", null, [
-            (f(!0), m(z, null, ve(t(se), (s, N) => (f(), m("col", {
+            (g(!0), b(z, null, pe(t(ve), (o, N) => (g(), b("col", {
               ref_for: !0,
               ref: (x) => n(x, N),
               key: N,
-              style: Ne(Nt(s, N))
+              style: Ne(wt(o, N))
             }, null, 4))), 128))
           ]),
-          t(q)["customize-headers"] ? L(l.$slots, "customize-headers", {}, void 0, !0, 0) : t(se).length && !l.hideHeader ? (f(), m("thead", {
+          t(q)["customize-headers"] ? D(l.$slots, "customize-headers", {}, void 0, !0, 0) : t(ve).length && !l.hideHeader ? (g(), b("thead", {
             key: 1,
-            class: F(["vue3-easy-data-table__header", [l.headerClassName]])
+            class: T(["vue3-easy-data-table__header", [l.headerClassName]])
           }, [
             C("tr", null, [
-              (f(!0), m(z, null, ve(t(se), (s, N) => (f(), m("th", {
+              (g(!0), b(z, null, pe(t(ve), (o, N) => (g(), b("th", {
                 key: N,
-                class: F([{
-                  sortable: s.sortable,
-                  none: s.sortable && s.sortType === "none",
-                  desc: s.sortable && s.sortType === "desc",
-                  asc: s.sortable && s.sortType === "asc",
-                  shadow: s.value === t(Ue)
+                class: T([{
+                  sortable: o.sortable,
+                  none: o.sortable && o.sortType === "none",
+                  desc: o.sortable && o.sortType === "desc",
+                  asc: o.sortable && o.sortType === "asc",
+                  shadow: o.value === t(ze)
                   // eslint-disable-next-line max-len
-                }, typeof l.headerItemClassName == "string" ? l.headerItemClassName : l.headerItemClassName(s, N + 1)]),
-                style: Ne(Ke(s.value)),
-                onClick: Te((x) => s.sortable && s.sortType ? t(ft)(s.value, s.sortType) : null, ["stop"])
+                }, typeof l.headerItemClassName == "string" ? l.headerItemClassName : l.headerItemClassName(o, N + 1)]),
+                style: Ne(Ge(o.value)),
+                onClick: Re((x) => o.sortable && o.sortType ? t(pt)(o.value, o.sortType) : null, ["stop"])
               }, [
-                s.text === "checkbox" ? (f(), ke(Et, {
-                  key: t(qe),
-                  status: t(qe),
+                o.text === "checkbox" ? (g(), ke(Ft, {
+                  key: t(Ve),
+                  status: t(Ve),
                   onChange: t(bt)
-                }, null, 8, ["status", "onChange"])) : (f(), m("span", {
+                }, null, 8, ["status", "onChange"])) : (g(), b("span", {
                   key: 1,
-                  class: F(["header", `direction-${t(B)}`])
+                  class: T(["header", `direction-${t(I)}`])
                 }, [
-                  t(q)[`header-${s.value}`] ? L(l.$slots, `header-${s.value}`, te({ ref_for: !0 }, s), void 0, !0, 0) : t(q)[`header-${s.value.toLowerCase()}`] ? L(l.$slots, `header-${s.value.toLowerCase()}`, te({ ref_for: !0 }, s), void 0, !0, 1) : t(q).header ? L(l.$slots, "header", te({ ref_for: !0 }, s), void 0, !0, 2) : (f(), m("span", ma, J(s.text), 1)),
-                  s.sortable ? (f(), m("i", {
-                    key: s.sortType ? s.sortType : "none",
-                    class: F(["sortType-icon", { desc: s.sortType === "desc" }])
-                  }, null, 2)) : O("", !0),
-                  t(G) && t(gt)(s.value) ? (f(), m("span", ha, J(t(yt)(s.value)), 1)) : O("", !0)
+                  t(q)[`header-${o.value}`] ? D(l.$slots, `header-${o.value}`, se({ ref_for: !0 }, o), void 0, !0, 0) : t(q)[`header-${o.value.toLowerCase()}`] ? D(l.$slots, `header-${o.value.toLowerCase()}`, se({ ref_for: !0 }, o), void 0, !0, 1) : t(q).header ? D(l.$slots, "header", se({ ref_for: !0 }, o), void 0, !0, 2) : (g(), b("span", ya, J(o.text), 1)),
+                  o.sortable ? (g(), b("i", {
+                    key: o.sortType ? o.sortType : "none",
+                    class: T(["sortType-icon", { desc: o.sortType === "desc" }])
+                  }, null, 2)) : V("", !0),
+                  t(G) && t(ft)(o.value) ? (g(), b("span", ma, J(t(gt)(o.value)), 1)) : V("", !0)
                 ], 2))
-              ], 14, ya))), 128))
+              ], 14, ga))), 128))
             ])
-          ], 2)) : O("", !0),
-          ct.value ? L(l.$slots, "body", Ce(Se(t(oe))), void 0, !0, 2) : t(De).length ? (f(), m("tbody", {
+          ], 2)) : V("", !0),
+          it.value ? D(l.$slots, "body", Ce(Se(t(le))), void 0, !0, 2) : t(Me).length ? (g(), b("tbody", {
             key: 3,
-            class: F(["vue3-easy-data-table__body", { "row-alternation": l.alternating }])
+            class: T(["vue3-easy-data-table__body", { "row-alternation": l.alternating }])
           }, [
-            L(l.$slots, "body-prepend", Ce(Se({
-              items: t(oe),
+            D(l.$slots, "body-prepend", Ce(Se({
+              items: t(le),
               pagination: {
                 isFirstPage: t(me),
                 isLastPage: t(ye),
                 currentPaginationNumber: t(K),
                 maxPaginationNumber: t(ge),
-                nextPage: t(he),
-                prevPage: t(be)
+                nextPage: t(be),
+                prevPage: t(he)
               },
-              headers: t(se)
+              headers: t(ve)
             })), void 0, !0),
-            (f(!0), m(z, null, ve(t(oe), (s, N) => (f(), m(z, { key: N }, [
+            (g(!0), b(z, null, pe(t(le), (o, N) => (g(), b(z, { key: N }, [
               C("tr", {
-                class: F([
+                class: T([
                   { "even-row": (N + 1) % 2 === 0 },
-                  typeof l.bodyRowClassName == "string" ? l.bodyRowClassName : l.bodyRowClassName(s, N + 1)
+                  typeof l.bodyRowClassName == "string" ? l.bodyRowClassName : l.bodyRowClassName(o, N + 1)
                 ]),
                 onClick: (x) => {
-                  t(Ge)(s, "single", x), l.showExpandIcon(s, N) && l.clickRowToExpand && t(je)(N + Pe.value, s, x);
+                  t(Ue)(o, "single", x), l.showExpandIcon(o, N) && l.clickRowToExpand && t(Je)(N + Pe.value, o, x);
                 },
                 onDblclick: (x) => {
-                  t(Ge)(s, "double", x);
+                  t(Ue)(o, "double", x);
                 },
                 onContextmenu: (x) => {
-                  wt(s, x);
+                  kt(o, x);
                 }
               }, [
-                (f(!0), m(z, null, ve(t(De), (x, St) => (f(), m("td", {
-                  key: St,
-                  style: Ne(Ke(x, "td")),
-                  class: F([{
-                    shadow: x === t(Ue),
-                    "can-expand": x === "expand" && l.showExpandIcon(s, N)
+                (g(!0), b(z, null, pe(t(Me), (x, Ct) => (g(), b("td", {
+                  key: Ct,
+                  style: Ne(Ge(x, "td")),
+                  class: T([{
+                    shadow: x === t(ze),
+                    "can-expand": x === "expand" && l.showExpandIcon(o, N)
                     // eslint-disable-next-line max-len
                   }, typeof l.bodyItemClassName == "string" ? l.bodyItemClassName : l.bodyItemClassName(x, N + 1), `direction-${t(P)}`]),
-                  onClick: (Qe) => x === "expand" && l.showExpandIcon(s, N) ? t(je)(N + Pe.value, s, Qe) : null
+                  onClick: (Ke) => x === "expand" && l.showExpandIcon(o, N) ? t(Je)(N + Pe.value, o, Ke) : null
                 }, [
-                  t(q)[`item-${x}`] ? L(l.$slots, `item-${x}`, te({ ref_for: !0 }, s), void 0, !0, 0) : t(q)[`item-${x.toLowerCase()}`] ? L(l.$slots, `item-${x.toLowerCase()}`, te({ ref_for: !0 }, s), void 0, !0, 1) : x === "expand" ? (f(), m(z, { key: 2 }, [
-                    l.showExpandIcon(s, N) ? (f(), m("i", {
+                  t(q)[`item-${x}`] ? D(l.$slots, `item-${x}`, se({ ref_for: !0 }, o), void 0, !0, 0) : t(q)[`item-${x.toLowerCase()}`] ? D(l.$slots, `item-${x.toLowerCase()}`, se({ ref_for: !0 }, o), void 0, !0, 1) : x === "expand" ? (g(), b(z, { key: 2 }, [
+                    l.showExpandIcon(o, N) ? (g(), b("i", {
                       key: 0,
-                      class: F(["expand-icon", { expanding: t(Je).includes(Pe.value + N) }])
-                    }, null, 2)) : O("", !0)
-                  ], 64)) : x === "checkbox" ? (f(), ke(Ht, {
+                      class: T(["expand-icon", { expanding: t(qe).includes(Pe.value + N) }])
+                    }, null, 2)) : V("", !0)
+                  ], 64)) : x === "checkbox" ? (g(), ke(Dt, {
                     key: 3,
-                    checked: s[x],
-                    onChange: (Qe) => t(xt)(s)
-                  }, null, 8, ["checked", "onChange"])) : t(q).item ? L(l.$slots, "item", te({ ref_for: !0 }, { column: x, item: s }), void 0, !0, 4) : (f(), m("div", {
+                    checked: o[x],
+                    onChange: (Ke) => t(ht)(o)
+                  }, null, 8, ["checked", "onChange"])) : t(q).item ? D(l.$slots, "item", se({ ref_for: !0 }, { column: x, item: o }), void 0, !0, 4) : (g(), b("div", {
                     key: 5,
-                    style: Ne(h.value)
-                  }, J(t(va)(x, s, t(_))), 5))
-                ], 14, xa))), 128))
+                    style: Ne(m.value)
+                  }, J(t(da)(x, o, t(v))), 5))
+                ], 14, ha))), 128))
               ], 42, ba),
-              Le.value && t(Je).includes(N + Pe.value) ? (f(), m(z, { key: 0 }, [
-                s.expandLoading ? (f(), ke(Qt, {
+              Te.value && t(qe).includes(N + Pe.value) ? (g(), b(z, { key: 0 }, [
+                o.expandLoading ? (g(), ke(Kt, {
                   key: 0,
                   class: "expand-loading"
-                })) : O("", !0),
-                t(w) ? (f(), m("tr", Pa, [
-                  C("td", {
-                    colspan: t(se).length
-                  }, [
-                    L(l.$slots, "expand", te({ ref_for: !0 }, s), void 0, !0)
-                  ], 8, ka)
-                ])) : L(l.$slots, "expand", te({ ref_for: !0 }, s), void 0, !0, 2)
-              ], 64)) : O("", !0)
+                })) : V("", !0),
+                D(l.$slots, "expand", se({ ref_for: !0 }, o), void 0, !0)
+              ], 64)) : V("", !0)
             ], 64))), 128)),
-            L(l.$slots, "body-append", Ce(Se({
-              items: t(oe),
+            D(l.$slots, "body-append", Ce(Se({
+              items: t(le),
               pagination: {
                 isFirstPage: t(me),
                 isLastPage: t(ye),
                 currentPaginationNumber: t(K),
                 maxPaginationNumber: t(ge),
-                nextPage: t(he),
-                prevPage: t(be),
+                nextPage: t(be),
+                prevPage: t(he),
                 updatePage: t(xe)
               },
-              headers: t(se)
+              headers: t(ve)
             })), void 0, !0)
-          ], 2)) : O("", !0)
-        ], 8, ga),
-        t(R) ? (f(), m("div", wa, [
-          T[1] || (T[1] = C("div", { class: "vue3-easy-data-table__loading-mask" }, null, -1)),
-          C("div", Na, [
-            it.value ? L(l.$slots, "loading", {}, void 0, !0, 0) : (f(), ke(Ut, { key: 1 }))
+          ], 2)) : V("", !0)
+        ], 8, fa),
+        t(S) ? (g(), b("div", xa, [
+          R[1] || (R[1] = C("div", { class: "vue3-easy-data-table__loading-mask" }, null, -1)),
+          C("div", Pa, [
+            ut.value ? D(l.$slots, "loading", {}, void 0, !0, 0) : (g(), ke(zt, { key: 1 }))
           ])
-        ])) : O("", !0),
-        !t(oe).length && !t(R) ? (f(), m("div", Ca, [
-          L(l.$slots, "empty-message", {}, () => [
-            Ye(J(l.emptyMessage), 1)
+        ])) : V("", !0),
+        !t(le).length && !t(S) ? (g(), b("div", ka, [
+          D(l.$slots, "empty-message", {}, () => [
+            Xe(J(l.emptyMessage), 1)
           ], !0)
-        ])) : O("", !0)
+        ])) : V("", !0)
       ], 2),
-      l.hideFooter ? O("", !0) : (f(), m("div", Sa, [
-        l.hideRowsPerPage ? O("", !0) : (f(), m("div", _a, [
-          Ye(J(l.rowsPerPageMessage) + " ", 1),
-          Ze(Jt, {
-            modelValue: t(ee),
-            "onUpdate:modelValue": T[0] || (T[0] = (s) => $t(ee) ? ee.value = s : null),
-            "rows-items": t(He)
+      l.hideFooter ? V("", !0) : (g(), b("div", wa, [
+        l.hideRowsPerPage ? V("", !0) : (g(), b("div", Na, [
+          Xe(J(l.rowsPerPageMessage) + " ", 1),
+          Ye(qt, {
+            modelValue: t(Y),
+            "onUpdate:modelValue": R[0] || (R[0] = (o) => At(Y) ? Y.value = o : null),
+            "rows-items": t(De)
           }, null, 8, ["modelValue", "rows-items"])
         ])),
-        C("div", Ia, J(`${t(We)}–${t(Ve)}`) + " " + J(t(nt)) + " " + J(t(we)), 1),
-        ut.value ? L(l.$slots, "pagination", Ce(Se({
+        C("div", Ca, J(`${t(Oe)}–${t(We)}`) + " " + J(t(at)) + " " + J(t(we)), 1),
+        ot.value ? D(l.$slots, "pagination", Ce(Se({
           isFirstPage: t(me),
           isLastPage: t(ye),
           currentPaginationNumber: t(K),
           maxPaginationNumber: t(ge),
-          nextPage: t(he),
-          prevPage: t(be)
-        })), void 0, !0, 1) : (f(), ke(aa, {
+          nextPage: t(be),
+          prevPage: t(he)
+        })), void 0, !0, 1) : (g(), ke(ta, {
           key: 2,
           "is-first-page": t(me),
           "is-last-page": t(ye),
-          onClickNextPage: t(he),
-          onClickPrevPage: t(be)
-        }, Rt({ _: 2 }, [
+          onClickNextPage: t(be),
+          onClickPrevPage: t(he)
+        }, $t({ _: 2 }, [
           l.buttonsPagination ? {
             name: "buttonsPagination",
-            fn: Tt(() => [
-              Ze(ea, {
+            fn: Rt(() => [
+              Ye(Zt, {
                 "current-pagination-number": t(K),
                 "max-pagination-number": t(ge),
                 onUpdatePage: t(xe)
@@ -1303,8 +1292,8 @@ const fa = {
       ]))
     ], 2));
   }
-}), Aa = /* @__PURE__ */ re(Ba, [["__scopeId", "data-v-94970977"]]);
-typeof window < "u" && window.Vue && window.Vue.createApp({}).component("Vue3EasyDataTable", Aa);
+}), _a = /* @__PURE__ */ te(Sa, [["__scopeId", "data-v-fd04a0e4"]]);
+typeof window < "u" && window.Vue && window.Vue.createApp({}).component("Vue3EasyDataTable", _a);
 export {
-  Aa as default
+  _a as default
 };
