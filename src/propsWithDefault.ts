@@ -31,6 +31,10 @@ export default {
     type: Number,
     default: 36,
   },
+  expandFullWidth: {
+    type: Boolean,
+    default: false,
+  },
   filterOptions: {
     type: Array as PropType<FilterOption[]>,
     default: null,

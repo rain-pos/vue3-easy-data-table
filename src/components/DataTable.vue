@@ -191,10 +191,19 @@
                 v-if="item.expandLoading"
                 class="expand-loading"
             />
+            <tr v-if="expandFullWidth">
+              <td :colspan="headersForRender.length">
+                <slot
+                  name="expand"
+                  v-bind="item"
+                />
+              </td>
+            </tr>
             <slot
-                name="expand"
-                v-bind="item"
-              />
+              v-else
+              name="expand"
+              v-bind="item"
+            />
             </template>
           </template>
           <slot
@@ -352,6 +361,7 @@ const {
   checkboxColumnWidth,
   currentPage,
   expandColumnWidth,
+  expandFullWidth,
   filterOptions,
   fixedCheckbox,
   fixedExpand,
